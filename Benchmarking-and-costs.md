@@ -8,7 +8,7 @@
 | Total data (no clipping)                          | 172.5 GB |
 | Approx. processing time                           | 11481 hr |
 | Price per hour compute time (`t2.xlarge`)         | $0.188/hr |
-| Estimated Total cost                              | $2158.54 |
+| Estimated total cost                              | $2158.54 |
 
 ### Using optimized ATLAS 
 
