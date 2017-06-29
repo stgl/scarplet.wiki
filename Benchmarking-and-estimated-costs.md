@@ -12,7 +12,7 @@
 
 ### Using optimized ATLAS 
 
-### Serial
+### Serial (laptop)
 (8/1024 GB) / 3.6 hr = 0.002 GB/hr
 
 172.5 GB / 0.002 GB/hr = 79488 hr or 9 yr
