@@ -1,3 +1,22 @@
+## Estimated costs: finest granularity search (*dkt* = 0.1)
+### No optimization
+
+|      |      |
+| :--- | ---: |
+| Time to complete test case (8 MB)                 | 0.52 hr |
+| Approx. processing rate                           | 0.015 GB/hr |
+| Total data (no clipping)                          | 172.5 GB |
+| Approx. processing time                           | 11481 hr |
+| Price per hour compute time (`t2.xlarge`)         | $0.188/hr |
+| Estimated Total cost                              | $2158.54 |
+
+### Using optimized ATLAS 
+
+### Serial
+(8/1024 GB) / 3.6 hr = 0.002 GB/hr
+
+172.5 GB / 0.002 GB/hr = 79488 hr or 9 yr
+
 ## Benchmark list
 
 **Parameters:** *dkt* = 0.1, *kt* max = 10^3.5, orientation -90/+90
