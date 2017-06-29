@@ -33,4 +33,9 @@ sudo pip install -U pip
 sudo pip install numpy scipy pyfftw
 ```
 
+Check that linked libraries are correct
+```
+python -c "import numpy; numpy.show_config()"
+```
+
 ### Benchmarking
