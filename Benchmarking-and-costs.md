@@ -10,7 +10,7 @@
 | Price per hour compute time (`t2.xlarge`)         | $0.188/hr |
 | Estimated total cost                              | $2158.54 |
 
-### Using optimized ATLAS 
+### Using optimized ATLAS + numexpr
 
 ### Serial (laptop)
 (8/1024 GB) / 3.6 hr = 0.002 GB/hr
@@ -19,7 +19,7 @@
 
 ## Benchmark list
 
-**Reference:** One 180 deg. search on `t2.xlarge` takes about 5 min,  on `c4.xlarge` about 4.3 min
+**Reference:** One 180 deg. search on 8MB data on `t2.xlarge` takes about 5 min,  on `c4.xlarge` about 4.3 min, with `numexpr` optimization about 3.8 min
 
 **Parameters:** *dkt* = 0.1, *kt* max = 10^3.5, orientation -90/+90
 
