@@ -29,8 +29,14 @@ sudo apt-get install libfftw libfftw3
 
 Install Python packages
 ```
+
+cd /path/to/libs
+sudo apt-get source python-numpy
+cd python-numpy-xxx
+mv site.cfg.example site.cfg
+echo "[atlas]\nlibrary_dirs=/usr/lib/atlas-base/lib\ninclude_dirs=/usr/lib/atlas-base/include\natlas_libs= lapack, f77blas, cblas, atlas" >> site.cfg
 sudo pip install -U pip
-sudo pip install numpy scipy pyfftw
+sudo pip install .
 ```
 
 Check that linked libraries are correct
