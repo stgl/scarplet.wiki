@@ -19,6 +19,8 @@
 
 ## Benchmark list
 
+**Reference:** One 180 deg. search on `t2.xlarge` takes about 5 min,  on `c4.xlarge` about 4.3 min
+
 **Parameters:** *dkt* = 0.1, *kt* max = 10^3.5, orientation -90/+90
 
 Test case             | Platform                                 | Time
