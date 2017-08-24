@@ -5,8 +5,9 @@
 - **Evaluate: JIT key functions**
 - Evaluate: use lockfile for pixel-by-pixel comparison...
 - Write convenience functions to crate profile plots
+- Migrate to Spot instances? (with Block?)
 
-## Current implementation dev. roadmap
+## Current implementation dev. tasks
 - Test and time multiple instances with task-specific queues
   - Try `c4.8xlarge` instances...
 - Get worker autoscaling working
