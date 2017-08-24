@@ -1,6 +1,7 @@
 ## Libraries for parallel compouting/distributed data
 - [`dask`](https://github.com/dask/dask-tutorial)
-  - [Blog pot, `dask` + `scipy`](https://nbviewer.jupyter.org/gist/mrocklin/ec745d6c2a12dddddb125ef460a4da76)
+  - [Blog post, distributed grid search](http://matthewrocklin.com/blog/work/2016/07/12/dask-learn-part-1)
+  - [Blog post, `dask` + `scipy`](https://nbviewer.jupyter.org/gist/mrocklin/ec745d6c2a12dddddb125ef460a4da76)
   - [Blog post, 10K images](http://matthewrocklin.com/blog/work/2017/01/17/dask-images)
   - [Docs for dist. ops](https://github.com/dask/dask-tutorial/blob/master/06_distributed_advanced.ipynb)
   - [`dask.distrbuted`](http://distributed.readthedocs.io/en/latest/)
