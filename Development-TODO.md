@@ -1,4 +1,5 @@
 ## September TODO
+- Mount EFS volume with data, intermediate results dir
 - Benchmark current implementation on large-mem. instances
 - **Evaluate: Re-implement with dask, dask.distributed**
 - **Evaluate: JIT key functions**
