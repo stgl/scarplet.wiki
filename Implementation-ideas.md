@@ -1,7 +1,8 @@
 ## Libraries for parallel compouting/distributed data
-- [dask](https://github.com/dask/dask-tutorial)
+- [`dask`](https://github.com/dask/dask-tutorial)
   - [Blog post, 10K images](http://matthewrocklin.com/blog/work/2017/01/17/dask-images)
   - [Docs for dist. ops](https://github.com/dask/dask-tutorial/blob/master/06_distributed_advanced.ipynb)
+  - [`dask.distrbuted`](http://distributed.readthedocs.io/en/latest/)
 
 ## Subroutine speedup
 - [JIT with Numba](http://numba.pydata.org/numba-doc/0.17.0/user/jit.html)
