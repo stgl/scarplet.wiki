@@ -1,9 +1,10 @@
 ## September TODO
 - Mount EFS volume with data, intermediate results dir
 - Benchmark current implementation on large-mem. instances
+- **Evaluate: Divide data into standard chunks (padded), cache curvature, cache template FFT**
 - **Evaluate: Re-implement with dask, dask.distributed**
 - **Evaluate: JIT key functions**
-- Evaluate: use lockfile for pixel-by-pixel comparison...
+- ~~Evaluate: use lockfile for pixel-by-pixel comparison...~~ :( multiple access slows down 
 - Write convenience functions to crate profile plots
 - Migrate to Spot instances? (with Block?)
 
