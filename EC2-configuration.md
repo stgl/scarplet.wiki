@@ -44,4 +44,30 @@ Check that linked libraries are correct
 python -c "import numpy; numpy.show_config()"
 ```
 
+### Storage
+
+#### Configuring a shared EFS volume
+
+Create the volume and add it to a security group (`sg-efs-xxxx`). Make sure accessing instances are in the same region/subregion.
+
+Add *inbound* SSH access rule to to the EC2 security group (`sg-ec2-xxxx`): 
+
+Type: SSH, Port: 22, Source: `0.0.0.0/0` or the EFS IP.
+
+Add *outbound* NFS access rule to EFS security group:
+
+Type: NFS (2049), Port: 2049, Source: `sg-ec2-xxxx`
+
+Make a mountpoint directory on your instance
+
+```
+sudo mkdir /efs
+```
+
+Mount the volume:
+
+```
+sudo mount -t nfs4 -o nfsvers=4.1,rsize=1048576,wsize=1048576,hard,timeo=600,retrans=2 <filesystem ID>.efs.us-west-2.amazonaws.com:/ /efs
+```
+
 ### Benchmarking
