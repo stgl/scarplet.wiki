@@ -1,11 +1,30 @@
 ## September TODO
-- Mount EFS volume with data, intermediate results dir
+### Benchmarking
 - Benchmark current implementation on large-mem. instances
-- **Evaluate: Divide data into standard chunks (padded), cache curvature, cache template FFT**
+- Benchmark serial steps (again), benchmark tree comparison
+- ~~Mount EFS volume with data, intermediate results dir~~
+- ~~**Evaluate: cache curvature, cache template FFT**~~
+  - Caching *everything* slows stuff down... but curv and template may be cached
+- ~~Evaluate: use lockfile for pixel-by-pixel comparison...~~ :( multiple access slows down 
+
+### Design changes
+- Implement single-step comparison GridWorker class
+- Implement Reducer class
+- Implement TreeReduce class
+  - Evaluate: should make log(|params|) comparisons, not |params|
+  - Should this be done for all age fits? (~35 params)
+  - Or all *templates*? (35*180 params)
+
+### I/O changes
+- Divide data into standard chunks (padded)
+- Cache templates 
+
+### Library/functional changes
 - **Evaluate: Re-implement with dask, dask.distributed**
 - **Evaluate: JIT key functions**
-- ~~Evaluate: use lockfile for pixel-by-pixel comparison...~~ :( multiple access slows down 
-- Write convenience functions to crate profile plots
+- Write convenience functions to create profile plots
+
+### AWS changes
 - Migrate to Spot instances? (with Block?)
 
 ## Current implementation dev. tasks
@@ -14,7 +33,7 @@
 - Get worker autoscaling working
   - Pause before sending out job (don't overload queue with lots of tasks...)
   - Try a different queue backend?
-  - Last chance option: pixel-by-pixel comparison using a binary best SNR file and a lockfile stored in S3 bucket
+  - ~~Last chance option: pixel-by-pixel comparison using a binary best SNR file and a lockfile stored in S3 bucket~~ this sucks, I/O bound with `memmap`
 - Processing time estimate
   - ~~`c4.xlarge`~~
   - `c4.8xlarge`
