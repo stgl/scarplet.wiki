@@ -1,7 +1,7 @@
 ## September TODO
 ### Benchmarking
 - Benchmark current implementation on large-mem. instances
-- Benchmark serial steps (again), benchmark tree comparison
+- ~~Benchmark serial steps (again), benchmark tree comparison~~
 - ~~Mount EFS volume with data, intermediate results dir~~
 - ~~**Evaluate: cache curvature, cache template FFT**~~
   - Caching *everything* slows stuff down... but curv and template may be cached
