@@ -28,8 +28,8 @@ Numexpr, etc optimized but nothing explicitly in parallel
 |:--------- | ---: |
 | Single search step (optimized and serial) | 1.4 s |
 | Single search step (optimized and cached) | 1.2 s |
+| Full serial fit for 2 ages steps (362 fits) | 460 s |
 | In-memory full comparison (optimized) | ? s |
-| Full serial fit for 2 ages steps (362 fits) | s |
 | Filling cache for single chunk (templates and curvature) | ~120 s |
 | Matching templates (362 templates) (cached) | 455 s | 
 | Tree reduce comparison (362 results) (cached) | 147 s |
