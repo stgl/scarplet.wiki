@@ -5,15 +5,15 @@
 - ~~Mount EFS volume with data, intermediate results dir~~
 - ~~**Evaluate: cache curvature, cache template FFT**~~
   - Caching *everything* slows stuff down... but curv and template may be cached
-- ~~Evaluate: use lockfile for pixel-by-pixel comparison...~~ :( multiple access slows down 
+- ~~Evaluate: use lockfile for pixel-by-pixel comparison...~~ **A : :( multiple access slows down**
 
 ### Design changes
 - Implement single-step comparison GridWorker class
 - Implement Reducer class
-- Implement TreeReduce class
-  - Evaluate: should make log(|params|) comparisons, not |params|
-  - Should this be done for all age fits? (~35 params)
-  - Or all *templates*? (35*180 params)
+- ~~Implement TreeReduce class~~ Implemented a linear reducer instead
+  - Evaluate: duh, reducing by pairs makes |params| - 1 comparisons
+  - Should this be done for all age fits? (~35 params) **A: Takes about 40 s for a full 32-param reduction on large grid**
+  - Or all *templates*? (35*180 params) **A: I/O heavy, seems to slow things down**
 
 ### I/O changes
 - Divide data into standard chunks (padded)
