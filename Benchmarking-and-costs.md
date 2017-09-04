@@ -1,24 +1,9 @@
-## Estimated costs: finest granularity search (*dkt* = 0.1)
-### No optimization
-
-|      |      |
-| :--- | ---: |
-| Time to complete test case (8 MB)                 | 0.52 hr |
-| Approx. processing rate                           | 0.015 GB/hr |
-| Total data (no clipping)                          | 172.5 GB |
-| Approx. processing time                           | 11481 hr |
-| Price per hour compute time (`t2.xlarge`)         | $0.188/hr |
-| Estimated total cost                              | $2158.54 |
-
-### Using optimized ATLAS + numexpr
-### Serial (laptop)
-(8/1024 GB) / 3.6 hr = 0.002 GB/hr
-
-172.5 GB / 0.002 GB/hr = 79488 hr or 9 yr
+## Benchmarking/costs: finest granularity search (*dkt* = 0.1)
 
 ## Performance of individual operations
 
 Serial operations on my laptop
+
 Numexpr, etc optimized but nothing explicitly in parallel
 
 1000 x 1000 test grid 
@@ -42,6 +27,23 @@ Time: Assume 1500 x 1500 padded chunks. Single search step in ~120 s. Assume 35 
 ~3 min/chunk*3600 chunks = 10800 min or 180 hr wall time (7.5 d)
 
 Cost: 35 instances*2 min = 1.17 hr compute time per chunk. ~4212 hr for all chunks. Full price, 4212 hr*$0.21/hr = $884.52
+
+### No optimization
+
+|      |      |
+| :--- | ---: |
+| Time to complete test case (8 MB)                 | 0.52 hr |
+| Approx. processing rate                           | 0.015 GB/hr |
+| Total data (no clipping)                          | 172.5 GB |
+| Approx. processing time                           | 11481 hr |
+| Price per hour compute time (`t2.xlarge`)         | $0.188/hr |
+| Estimated total cost                              | $2158.54 |
+
+### Using optimized ATLAS + numexpr
+### Serial (laptop)
+(8/1024 GB) / 3.6 hr = 0.002 GB/hr
+
+172.5 GB / 0.002 GB/hr = 79488 hr or 9 yr
 
 ## Benchmark list
 
