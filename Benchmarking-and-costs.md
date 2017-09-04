@@ -11,7 +11,6 @@
 | Estimated total cost                              | $2158.54 |
 
 ### Using optimized ATLAS + numexpr
-
 ### Serial (laptop)
 (8/1024 GB) / 3.6 hr = 0.002 GB/hr
 
@@ -24,7 +23,7 @@ Numexpr, etc optimized but nothing explicitly in parallel
 
 1000 x 1000 test grid 
 
-| Operation | Time (laptop) | Time (`c4.large` + EFS) |
+| Operation | Time (laptop) | Time (`c3.xlarge` + EFS) |
 |:--------- | ---: | ---: |
 | Single search step (optimized and serial) | 1.4 s | 0.58 +/- 0.01 s |
 | Single search step (optimized and cached) | 1.2 s | 0.56/0.55 s  |
@@ -35,6 +34,14 @@ Numexpr, etc optimized but nothing explicitly in parallel
 | Reduce comparison for 2 age step (181 results) (cached) | 74 s | 0.38 s |
 
 Best combination: use serial comparison as atomic task (fastest, little I/O), then compare results via Reduce
+
+### Time/Cost estimate
+
+Time: Assume 1500 x 1500 padded chunks. Single search step in ~120 s. Assume 35 steps and 35 instances.
+120 s/step + 40 s comparison time =  120 s in (perfectly) parallel search + 40 s = ~160 s or 2 min 40 s/chunk
+~3 min/chunk*3600 chunks = 10800 min or 180 hr wall time (7.5 d)
+
+Cost: 35 instances*2 min = 1.17 hr compute time per chunk. ~4212 hr for all chunks. Full price, 4212 hr*$0.21/hr = $884.52
 
 ## Benchmark list
 
