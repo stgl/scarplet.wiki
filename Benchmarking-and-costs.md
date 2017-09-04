@@ -26,7 +26,9 @@ Time: Assume 1500 x 1500 padded chunks. Single search step in ~120 s. Assume 35 
 120 s/step + 40 s comparison time =  120 s in (perfectly) parallel search + 40 s = ~160 s or 2 min 40 s/chunk
 ~3 min/chunk*3600 chunks = 10800 min or 180 hr wall time (7.5 d)
 
-Cost: 35 instances*2 min = 1.17 hr compute time per chunk. ~4306 hr for all chunks. Full price, 4212 hr*$0.21/hr = $904.42
+Cost: 35 instances*2 min = 1.17 hr compute time per chunk. ~4306 hr for all chunks. 
+
+Full price, 4212 hr*$0.21/hr = $904.42
 
 ### No optimization
 
