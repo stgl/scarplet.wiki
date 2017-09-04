@@ -24,15 +24,17 @@ Numexpr, etc optimized but nothing explicitly in parallel
 
 1000 x 1000 test grid 
 
-| Operation | Time (laptop) | Time (`c4.large`) |
+| Operation | Time (laptop) | Time (`c4.large` + EFS) |
 |:--------- | ---: | ---: |
-| Single search step (optimized and serial) | 1.4 s | |
-| Single search step (optimized and cached) | 1.2 s | |
-| Full serial fit for 2 ages steps (362 fits) | 460 s | |
+| Single search step (optimized and serial) | 1.4 s | 0.58 +/- 0.01 s |
+| Single search step (optimized and cached) | 1.2 s | 0.56/0.55 s  |
+| Full serial fit for 1 age steps (181 fits) | 230 s | 40 s |
 | In-memory full comparison (optimized) | ? s | |
-| Filling cache for single chunk (templates and curvature) | ~120 s | |
-| Matching templates (362 templates) (cached) | 455 s | |
-| Tree reduce comparison (362 results) (cached) | 147 s | |
+| Filling cache for single chunk (templates and curvature) | ~120 s | 90-130 s |
+| Matching templates for 1 age step (181 templates) (cached) | 225 s | 96 s |
+| Reduce comparison for 2 age step (181 results) (cached) | 74 s | 0.38 s |
+
+Best combination: use serial comparison as atomic task (fastest, little I/O), then compare results via Reduce
 
 ## Benchmark list
 
