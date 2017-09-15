@@ -2,6 +2,19 @@
 
 ## Performance of individual operations
 
+### Real data
+
+- Single 2000 x 2000 tile
+- `c4.xlarge`
+- Multicore template matching
+
+| Operation | Time (`c4.xlarge` + EFS) |
+|:--------- | ---: |
+| Full fit for one age step (multicore) | ~103 s |
+| Comparison of two results | ~5 s |
+
+### Synthetic data
+
 Serial operations on my laptop
 
 Numexpr, etc optimized but nothing explicitly in parallel
