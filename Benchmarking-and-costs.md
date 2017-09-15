@@ -15,11 +15,9 @@
 
 ### Synthetic data
 
-Serial operations on my laptop
-
-Numexpr, etc optimized but nothing explicitly in parallel
-
-1000 x 1000 test grid 
+- Serial operations on my laptop
+- Numexpr, etc optimized but nothing explicitly in parallel
+- 1000 x 1000 test grid 
 
 | Operation | Time (laptop) | Time (`c3.xlarge` + EFS) |
 |:--------- | ---: | ---: |
