@@ -13,6 +13,15 @@
 | Full fit for one age step (multicore) | ~103 s |
 | Comparison of two results | ~5 s |
 
+| Test case | Platform | Time |
+|:--------- | :------- | ---: |
+Synthetic (~500 x 4000) | CEES (Tool 3)                            |  
+"                       | AWS: scarp-reduce on 35 x `c4.xlarge`    | 
+Synthetic (~500 x 4000) | CEES (Tool 3)                            |  
+"                       | AWS: scarp-reduce on 35 x `c4.xlarge`    | 
+Carrizo (~500 x 4000)   | CEES (Tool 3)                            |  
+"                       | AWS: scarp-reduce on 35 x `c4.xlarge`    | 
+
 ### Synthetic data
 
 - Serial operations on my laptop
@@ -62,20 +71,24 @@ Full price, 4212 hr*$0.21/hr = $904.42
 
 **Reference:** One 180 deg. search on 8MB data on `t2.xlarge` takes about 5 min,  on `c4.xlarge` about 4.3 min, with `numexpr` optimization about 3.8 min
 
-**Parameters:** *dkt* = 0.1, *kt* max = 10^3.5, orientation -90/+90
+**Parameters:** *dkt* = 0.1, *kt* max = 10^3.5, orientation -90/+90, *dang* = 1 deg
 
 Test case             | Platform                                 | Time
 :-------------------- | :--------------------------------------- | ---------:
-Synthetic (200 x 200) | Laptop (using 1/4 2.5 GHz CPU, 4 GB RAM) |  
+Synthetic (200 x 200) | Laptop (using 1/4 2.5 GHz CPU, 4 GB RAM) | 
+"                     | CEES (Tool 3)                            |  
 "                     | AWS (5 x *t2.xlarge* instances)          | 
 "                     | AWS                                      | 
-Synthetic (400 x 400) | Laptop                                   |  
+Synthetic (400 x 400) | Laptop                                   |
+"                     | CEES (Tool 3)                            |   
 "                     | AWS                                      | 
 "                     | AWS                                      | 
 Carrizo (~500 x 4000) | Laptop                                   | 3.6 hrs 
+"                     | CEES (Tool 3)                            |  
 "                     | AWS: Fit on instances, compare on laptop | ~1 hr (62 min) 
 "                     | AWS: Fit and compare on instances        | ~0.52 hr (31 min) 
 "                     | AWS: Single-search step granularity      | > 13 hrs
+
 
 **Parameters:** *dkt* = 0.25, *kt* max = 10^3.5, orientation -90/+90
 
@@ -90,6 +103,7 @@ Synthetic (400 x 400) | Laptop                                   |
 Carrizo (~500 x 4000) | Laptop                                   | 1.4 hrs (85 min)
 "                     | AWS Fit on instances, compare on laptop  | 20 min
 "                     | AWS                                      | 
+
 
 
 
