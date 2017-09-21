@@ -17,7 +17,7 @@
 |:--------- | :------- | ---: |
 Synthetic (~100 x 100) | CEES (Tool 3)                             | 36 s
 "                       | AWS: scarp-reduce on 35 x `c4.xlarge`    | 
-Synthetic (~2000 x 2000)| CEES (Tool 3)                            |  
+Synthetic (~2000 x 2000)| CEES (Tool 3)                            | 7436 s
 "                       | AWS: scarp-reduce on 35 x `c4.xlarge`    | 
 Carrizo (~500 x 4000)   | CEES (Tool 3)                            | 5269 s
 "                       | AWS: scarp-reduce on 35 x `c4.xlarge`    | 
