@@ -15,12 +15,14 @@
 
 | Test case | Platform | Time |
 |:--------- | :------- | ---: |
-Synthetic (~100 x 100) | CEES (Tool 3)                             | 36 s
-"                       | AWS: scarp-reduce on 35 x `c4.xlarge`    | 
-Synthetic (~2000 x 2000)| CEES (Tool 3)                            | 7436 s
-"                       | AWS: scarp-reduce on 35 x `c4.xlarge`    | 624 s (average: )
-Carrizo (~500 x 4000)   | CEES (Tool 3)                            | 5269 s
-"                       | AWS: scarp-reduce on 35 x `c4.xlarge`    | 
+Synthetic (100 x 100)    | CEES (Tool 3)                            | 36 s
+"                        | AWS: scarp-reduce on 35 x `c4.xlarge`    | 
+Synthetic (500 x 500)    | CEES (Tool 3)                            | 
+"                        | AWS: scarp-reduce on 35 x `c4.xlarge`    | 
+Single tile (2000 x 2000)| CEES (Tool 3)                            | 7436 s
+"                        | AWS: scarp-reduce on 35 x `c4.xlarge`    | 624 s (average: 257 s)
+Carrizo (~500 x 4000)    | CEES (Tool 3)                            | 5269 s
+"                        | AWS: scarp-reduce on 35 x `c4.xlarge`    | 
 
 ### Synthetic data
 
