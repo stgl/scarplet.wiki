@@ -1,4 +1,4 @@
-## Questions
+## Research questions
 - Does local relief correlate with mapped faults?
   - Quat. faults vs. local relief
   - Template amplitudes, continuity vs relief
