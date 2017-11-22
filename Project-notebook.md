@@ -1,7 +1,12 @@
 ## Research questions
-- Does local relief correlate with mapped faults?
-  - Quat. faults vs. local relief
-  - Template amplitudes, continuity vs relief
+
+### Landscape conditions or geology
+
+- Does local relief correlate with mapped faults? **No**
+  - ~~Quat. fault categories vs. local relief~~ **Weak differences in median relief**
+  - ~~True positive rate vs relief~~ **Weak correlation**
+  - Template amplitudes vs relief
+  - Template ages vs relief
 
 - Are well-mapped (mappable?) segments of SAF preferentially associated with 
   - Uplifted marine rocks?
@@ -10,3 +15,23 @@
 
 - Where do putative mapped fault terminations occur in high/complex topography? Where is slip xfer indicated by local high topography?
   - Examples: Mendocino Highlands/Maacama, Mission Hills/Hayward-Calaveras
+
+- Are template matching *failures* associated with:
+  - Ambient topographic conditions? (prev. question, Sonoma)
+  - Low slip rates?
+
+### Slip rate
+
+- Are scarp-like landforms better detected or expressed in higher slip rate fault zones? 
+
+- Given two landscapes with similar relief, are scarp-like landforms better detected in the higher slip rate fault zone?
+
+### Classification
+
+- Does increasing template window size increase the TP rate of the classifier? AUC?
+
+### Validation
+
+- Do template amplitudes/morphologic ages agree with field-based morphologic dating of strike slip fault scarps? How accurate are template age estimates? **Yes, biased low, Factor of 2-3**
+
+- Do template amplitudes/morphologic ages agree with field-based morphologic dating of non-tectonic wave-cut  scarps? How accurate are template age estimates?
