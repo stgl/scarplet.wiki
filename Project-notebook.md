@@ -32,6 +32,6 @@
 
 ### Validation
 
-- Do template amplitudes/morphologic ages agree with field-based morphologic dating of strike slip fault scarps? How accurate are template age estimates? **Yes, biased low, Factor of 2-3**
+- Do template amplitudes/morphologic ages agree with field-based morphologic dating of strike slip fault scarps? **Amplitudes: Partly, no amplitude gradient. Ages: Yes, biased low** How accurate are template age estimates? **Factor of 2-3**
 
 - Do template amplitudes/morphologic ages agree with field-based morphologic dating of non-tectonic wave-cut  scarps? How accurate are template age estimates?
