@@ -17,8 +17,10 @@
   - Examples: Mendocino Highlands/Maacama, Mission Hills/Hayward-Calaveras
 
 - Are template matching *failures* associated with:
-  - Ambient topographic conditions? (prev. question, Sonoma)
+  - Ambient topographic conditions? (prev. question, Sonoma Mountain)
   - Low slip rates?
+  - Drainage capture?
+  - Basin geometry?
 
 ### Slip rate
 
