@@ -22,6 +22,8 @@
   - Drainage capture?
   - Basin geometry?
 
+- Are template matching successes correlated with the location of mapped geomorphic features?
+
 ### Slip rate
 
 - Are scarp-like landforms better detected or expressed in higher slip rate fault zones? 
@@ -32,8 +34,14 @@
 
 - Does increasing template window size increase the TP rate of the classifier? AUC?
 
+- What is the angular distribution of the number of pixels detected over a given SNR threshold? 
+  - For each tile? 
+  - For the entire dataset?
+  - How do the principal directions vary across the dataset?
+  - What is the background detection rate for each principle direction?
+
 ### Validation
 
 - Do template amplitudes/morphologic ages agree with field-based morphologic dating of strike slip fault scarps? **Amplitudes: Partly, no amplitude gradient. Ages: Yes, biased low** How accurate are template age estimates? **Factor of 2-3**
 
-- Do template amplitudes/morphologic ages agree with field-based morphologic dating of non-tectonic wave-cut  scarps? How accurate are template age estimates?
+- ~~Do template amplitudes/morphologic ages agree with field-based morphologic dating of non-tectonic wave-cut  scarps? How accurate are template age estimates?~~ **Unknown, bad data**
