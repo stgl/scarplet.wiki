@@ -24,6 +24,8 @@
 
 - Are template matching successes correlated with the location of mapped geomorphic features?
 
+- Are template matching successes correlated with favorably oriented low relief landscapes?
+
 ### Slip rate
 
 - Are scarp-like landforms better detected or expressed in higher slip rate fault zones? 
@@ -33,6 +35,8 @@
 ### Classification
 
 - Does increasing template window size increase the TP rate of the classifier? AUC?
+
+- Does performing an orientation-constrained search improve the TP rate of the classifier?
 
 - What is the angular distribution of the number of pixels detected over a given SNR threshold? 
   - For each tile? 
