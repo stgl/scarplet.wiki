@@ -52,6 +52,13 @@
     - Probabilistic/gradient based
     - State of the art
 
+### Template scale
+
+- How do SNRs change with scale?
+- Do we observe higher amplitudes generally at larger template scales?
+- Is mapped feature scale related to SNR trends for individual feature categories?
+  - e.g., decrease in median SNR for saddle features in Green Valley -- is this related to saddle scale (< 500 m?)
+
 ### Validation
 
 - Do template amplitudes/morphologic ages agree with field-based morphologic dating of strike slip fault scarps? **Amplitudes: Partly, no amplitude gradient. Ages: Yes, biased low** How accurate are template age estimates? **Factor of 2-3**
