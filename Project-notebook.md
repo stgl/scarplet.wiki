@@ -44,6 +44,14 @@
   - How do the principal directions vary across the dataset?
   - What is the background detection rate for each principle direction?
 
+- How do AUCs/ROCs for this problem compare to other classifiers? 
+  - Simple object detection (one class)?
+    - Probabilistic/template based
+    - State of the art
+   - Edge detection?
+    - Probabilistic/gradient based
+    - State of the art
+
 ### Validation
 
 - Do template amplitudes/morphologic ages agree with field-based morphologic dating of strike slip fault scarps? **Amplitudes: Partly, no amplitude gradient. Ages: Yes, biased low** How accurate are template age estimates? **Factor of 2-3**
