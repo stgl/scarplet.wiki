@@ -54,8 +54,8 @@
 
 ### Template scale
 
-- How do SNRs change with scale?
-- Do we observe higher amplitudes generally at larger template scales?
+- How do SNRs change with scale? **In general, not large increase**
+- Do we observe higher amplitudes generally at larger template scales? **Not uniform increase**
 - Is mapped feature scale related to SNR trends for individual feature categories?
   - e.g., decrease in median SNR for saddle features in Green Valley -- is this related to saddle scale (< 500 m?)
 
