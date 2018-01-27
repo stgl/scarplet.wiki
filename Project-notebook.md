@@ -49,8 +49,8 @@
     - Probabilistic/template based
     - State of the art
    - Edge detection?
-    - Probabilistic/gradient based
-    - State of the art
+     - Probabilistic/gradient based
+     - State of the art
 
 ### Template scale
 
