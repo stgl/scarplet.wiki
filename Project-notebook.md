@@ -34,9 +34,9 @@
 
 ### Classification
 
-- Does increasing template window size increase the TP rate of the classifier? AUC?
+- Does increasing template window size increase the TP rate of the classifier? AUC? **Yes**
 
-- Does performing an orientation-constrained search improve the TP rate of the classifier?
+- Does performing an orientation-constrained search improve the TP rate of the classifier? **Yes**
 
 - What is the angular distribution of the number of pixels detected over a given SNR threshold? 
   - For each tile? 
