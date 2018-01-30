@@ -22,7 +22,9 @@
   - Drainage capture?
   - Basin geometry?
 
-- Are template matching successes correlated with the location of mapped geomorphic features?
+- Are template matching successes correlated with the location of mapped geomorphic features? 
+  - **GVF: higher SNRs in neighborhood of mapped features**
+  - **NC: don't know yet**
 
 - Are template matching successes correlated with favorably oriented low relief landscapes?
 
