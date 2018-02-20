@@ -21,7 +21,7 @@ Synthetic (500 x 500)    | CEES (Tool 3)                            | 515 s
 "                        | AWS: scarp-reduce on 35 x `c4.xlarge`    | 13.38 s
 Single tile (2000 x 2000)| CEES (Tool 3)                            | 7436 s
 "                        | AWS: scarp-reduce on 35 x `c4.xlarge`    | 624 s (average: 257 s)
-Carrizo (~500 x 4000)    | CEES (Tool 3)                            | 5269 s
+Carrizo (505 x 4169)    | CEES (Tool 3)                            | 5269 s
 "                        | AWS: scarp-reduce on 35 x `c4.xlarge`    | 
 
 ### Synthetic data
